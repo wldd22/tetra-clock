@@ -113,6 +113,6 @@ After some closer inspection, the problem became clearly visible. My soldering, 
 
 Here's what my soldering looked like (with the problem joints marked)
 
-![Soldering](https://halflife.hackclub-assets.com/sessions/WlipWVmF6UnTGNkVVXdowr37dB4xoM3o/604b07d24515e10625510963b4694c822f62722137b995018839ca6fb3e8cb10.png)
+![Soldering](https://halflife.hackclub-assets.com/sessions/WlipWVmF6UnTGNkVVXdowr37dB4xoM3o/62d40f5ef878bcb966379e8950895dd833b916f9bc8e0543c3d9b3d18d710313.png)
 
 ![Soldering](https://halflife.hackclub-assets.com/sessions/WlipWVmF6UnTGNkVVXdowr37dB4xoM3o/da4ac44ce7127a1a21b2fa8bf008e66273ad39ad91484b9c2ba2f9ecfa0bb278.png)
